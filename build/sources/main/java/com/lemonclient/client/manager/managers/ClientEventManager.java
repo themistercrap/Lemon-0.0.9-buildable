@@ -236,6 +236,8 @@ public enum ClientEventManager implements Manager {
          PeekCmd.drop = (EntityItem)entity;
          PeekCmd.metadataTicks = 0;
       }
+
+      LemonClient.EVENT_BUS.post(event);
    }
 
    @SubscribeEvent

@@ -5,6 +5,9 @@
       "net/minecraft/entity/Entity.resetPositionToBB()V": "Lnet/minecraft/entity/Entity;func_174829_m()V",
       "applyEntityCollision": "Lnet/minecraft/entity/Entity;func_70108_f(Lnet/minecraft/entity/Entity;)V"
     },
+    "com/lemonclient/mixin/mixins/accessor/AccessorGuiScreenHorseInventory": {
+      "horseInventory": "field_147029_w:Lnet/minecraft/inventory/IInventory;"
+    },
     "com/lemonclient/mixin/mixins/MixinBlockSoulSand": {
       "onEntityCollision": "Lnet/minecraft/block/BlockSoulSand;func_180634_a(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/Entity;)V"
     },
@@ -221,6 +224,9 @@
         "net/minecraft/entity/Entity.resetPositionToBB()V": "Lvg;ad()V",
         "applyEntityCollision": "Lvg;i(Lvg;)V"
       },
+      "com/lemonclient/mixin/mixins/accessor/AccessorGuiScreenHorseInventory": {
+        "horseInventory": "x:Ltv;"
+      },
       "com/lemonclient/mixin/mixins/MixinBlockSoulSand": {
         "onEntityCollision": "Latx;a(Lamu;Let;Lawt;Lvg;)V"
       },
@@ -435,6 +441,9 @@
         "move": "Lnet/minecraft/entity/Entity;func_70091_d(Lnet/minecraft/entity/MoverType;DDD)V",
         "net/minecraft/entity/Entity.resetPositionToBB()V": "Lnet/minecraft/entity/Entity;func_174829_m()V",
         "applyEntityCollision": "Lnet/minecraft/entity/Entity;func_70108_f(Lnet/minecraft/entity/Entity;)V"
+      },
+      "com/lemonclient/mixin/mixins/accessor/AccessorGuiScreenHorseInventory": {
+        "horseInventory": "field_147029_w:Lnet/minecraft/inventory/IInventory;"
       },
       "com/lemonclient/mixin/mixins/MixinBlockSoulSand": {
         "onEntityCollision": "Lnet/minecraft/block/BlockSoulSand;func_180634_a(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/Entity;)V"

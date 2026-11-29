@@ -46,6 +46,7 @@
     "MixinRender",
     "MixinRenderCrystal",
     "MixinWorldClient",
+    "accessor.AccessorGuiScreenHorseInventory",
     "accessor.AccessorMinecraft",
     "accessor.AccessorPlayerControllerMP",
     "accessor.AccessorTimer"
