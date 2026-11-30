@@ -10,3 +10,373 @@
 - doihi1409 : Thanks for your Lemon 0.0.9.
 - smug2f : Lemon build framework (I got it from him from Lemon 0.0.8 buildable, thank you).
 - 220814 : rewrite 50% of the decoded code.
+
+# Modules
+
+339 modules, grouped by category:
+
+## Combat (61)
+
+- 32kTotem
+- Anchor
+- AntiAim
+- AntiCity
+- AntiLevitation
+- AntiRegear
+- ArmorRegear
+- Aura
+- AutoAnvil
+- AutoArmor
+- AutoBowRelease
+- AutoCity
+- AutoClicker
+- AutoCreeper
+- AutoCrystal
+- AutoDisconnect
+- AutoDrop
+- AutoHoleMine
+- AutoLog
+- AutoMend
+- AutoMineBurrow
+- AutoObsidian
+- AutoPhase
+- AutoSelfFill
+- AutoSkull
+- AutoSurround
+- AutoTotem
+- AutoTrap
+- AutoWeb
+- AutoWither
+- BedAura
+- Blocker
+- BlockHead
+- BowAim
+- BowAimbot
+- BowSpam
+- BurrowBypass
+- CevBlocker
+- CevBreaker
+- CrawlTrap
+- Criticals
+- CrystalHit
+- FeetTrap
+- HitboxIgnore
+- HoleFill
+- Ignite
+- KillAura
+- Quiver
+- Reach
+- RotationLock
+- Rotations
+- SelfBlock
+- SmoothAim
+- Surround
+- Swing
+- TickShift
+- Trap
+- TridentTweaks
+- Trigger
+- TriggerBot
+- Yaw
+
+## Dev (18)
+
+- AntiHoleCamper
+- AntiHolePush
+- AntiPush
+- AutoChase
+- AutoConcrete
+- AutoPot
+- AutoShulker
+- AutoSwitchEChest
+- BedCev
+- BetterTrap
+- BlockMove
+- Debug
+- FakePlayerDev
+- Offhand
+- PistonAura
+- PullCrystal
+- SelfBed
+- SwordSwitch
+
+## Exploits (22)
+
+- 6bDupe
+- AntiChunkBan
+- BowExploit
+- ClickTP
+- ClipFlight
+- Crasher
+- FastBreak
+- Fucker
+- InventorySync
+- LiquidInteract
+- MioClip
+- MountFinder
+- NoDesync
+- NoWeb
+- Orebfuscator
+- PacketMine
+- PacketUtils
+- PingSpoof
+- Portal
+- RoofInteract
+- SpeedMine
+- StashFinder
+
+## GUI (10)
+
+- Background
+- ClickGUI
+- Colors
+- Config
+- CustomFont
+- HudEditor
+- MainMenu
+- PortalGui
+- Theme
+- Windows
+
+## HUD (18)
+
+- ArmorAlert
+- ArmorHUD
+- BossStack
+- Coordinates
+- EatTimer
+- HUD
+- Information
+- InventoryViewer
+- Notifications
+- Notifier
+- PotionEffects
+- Radar
+- ShowArrayList
+- Speedometer
+- TextRadar
+- TrueDurability
+- Watermark
+- Welcomer
+
+## Misc (98)
+
+- AirPlace
+- Announcer
+- AntiBookBan
+- AntiBots
+- AntiContainer
+- AntiHunger
+- AntiLag
+- AntiPacket
+- AntiQuit
+- AntiSpam
+- AntiVanish
+- Auto Duper
+- Auto Highway
+- AutoAccept
+- AutoEat
+- AutoEXP
+- AutoFish
+- AutoGear
+- AutoHole
+- AutoMine
+- AutoMount
+- AutoNametag
+- AutoReconnect
+- AutoReply
+- AutoRespawn
+- AutoShear
+- AutoSorter
+- AutoSoup
+- AutoSpawner
+- AutoTool
+- AutoTrader
+- AutoTunnel
+- Avoid
+- Baritone
+- BaseFinder
+- BetterChat
+- ChatAppend
+- ChatColors
+- ChatModifier
+- ChestAura
+- ChestStealer
+- ClientSideTime
+- ColorSigns
+- CopsAndCrims
+- Copy IP
+- DiscordRPC
+- Environment
+- ExtraChat
+- ExtraChest
+- ExtraCraft
+- ExtraScreenshot
+- ExtraSign
+- ExtraTab
+- ExtraTooltips
+- FancyChat
+- FastPlace
+- FastUse
+- ForcePlace
+- Gamemode
+- GhostHand
+- GreenText
+- Greeter
+- Heaven
+- HoleFiller
+- HotbarRefill
+- HotbarReplenish
+- InvCleaner
+- InventoryCleaner
+- KillEffect
+- LagDetector
+- LagReducer
+- Language
+- LemonClient
+- MCF
+- MCP
+- MiddleClick
+- MobOwner
+- MultiTask
+- NameProtect
+- NoKick
+- NoMineAnimation
+- NoteBot
+- NoteTuner
+- Nuker
+- PacketLogger
+- Peek
+- Predict
+- PvPInfo
+- Regen
+- RichPresence
+- RusherCrypt
+- Scaffold
+- Search
+- Spammer
+- Timer
+- Timestamps
+- Translate
+- XCarry
+
+## Movement (46)
+
+- AntiAFK
+- AntiVoid
+- AutoWalk
+- Blink
+- BoatFly
+- ChorusControl
+- ClickPearl
+- ElytraFly
+- ElytraSwap
+- ElytraTweaks
+- EntityControl
+- EntitySpeed
+- FakeLag
+- FastFall
+- FastSwim
+- Flight
+- Freecam
+- HighJump
+- HoleSnap
+- IceSpeed
+- InventoryMove
+- Jesus
+- LevitationControl
+- LiquidSpeed
+- LongJump
+- NoFall
+- NoForceRotate
+- NoGlitchBlocks
+- NoJumpDelay
+- NoSlow
+- PacketFly
+- Parkour
+- Pearl
+- Phase
+- PhaseWalk
+- PlayerTweaks
+- PortalGodMode
+- Safewalk
+- Sneak
+- Speed+
+- Sprint
+- Step
+- StrafeBypass
+- TargetStrafe
+- Velocity
+- WaterSpeed
+
+## qwq (10)
+
+- AntiUnicode
+- AutoEz
+- AutoIgnore
+- AutoSpam
+- ChatBot
+- ChatLag
+- FriendlyModule
+- Friends
+- NoteSpam
+- test Module
+
+## Render (56)
+
+- ActiveSpawners
+- AntiFog
+- BlockHighlight
+- BlockOutline
+- BlockTweaks
+- Borders
+- BreadCrumbs
+- BreakESP
+- BreakHighlight
+- BurrowESP
+- Cape
+- Capes
+- Chams
+- ChorusViewer
+- ClientTime
+- ColorModifier
+- Crosshair
+- CrystalChams
+- Entities
+- ESP
+- FreeLook
+- FullBright
+- Hitmarkers
+- HoleESP
+- LogoutSpots
+- Nametags
+- NewChunks
+- NoBob
+- NoFallingBlocks
+- NoRender
+- NoRotate
+- NoWeather
+- RainbowEnchant
+- Randar
+- RangeCircle
+- RenderTweaks
+- RotateFixer
+- Seeker
+- Shaders
+- ShulkerESP
+- ShulkerViewer
+- Skeleton
+- SkinBlink
+- SmallShield
+- SourceRemover
+- SwingSpeed
+- Tracers
+- Trails
+- Trajectories
+- ViewClip
+- ViewModel
+- VoidESP
+- Wallhack
+- Waypoints
+- Xray
+- Zoom
