@@ -4,6 +4,7 @@ import club.minnced.discord.rpc.DiscordRPC;
 import com.lemonclient.api.config.SaveConfig;
 import com.lemonclient.api.util.player.Locks;
 import com.lemonclient.api.util.player.social.SocialManager;
+import com.lemonclient.client.LemonClient;
 import com.lemonclient.client.module.ModuleManager;
 import com.lemonclient.client.module.modules.misc.AntiSpam;
 import com.lemonclient.client.module.modules.misc.MultiTask;
@@ -189,30 +190,35 @@ public class MixinMinecraft {
 
    @Redirect(method = "run", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/Minecraft;displayCrashReport(Lnet/minecraft/crash/CrashReport;)V"))
    public void displayCrashReportHook(Minecraft minecraft, CrashReport crashReport) {
-      this.lemonclient$removeIgnore();
-      SaveConfig.init();
-      this.lemonclient$discordRPC.Discord_Shutdown();
-      this.lemonclient$discordRPC.Discord_ClearPresence();
+      this.lemonclient$shutdownClient();
    }
 
    @Inject(method = "shutdownMinecraftApplet", at = @At("HEAD"))
    private void stopClient(CallbackInfo callbackInfo) {
-      this.lemonclient$removeIgnore();
-      SaveConfig.init();
-      this.lemonclient$discordRPC.Discord_Shutdown();
-      this.lemonclient$discordRPC.Discord_ClearPresence();
+      this.lemonclient$shutdownClient();
    }
 
    @Inject(method = "crashed", at = @At("HEAD"))
    public void crashed(CrashReport crash, CallbackInfo callbackInfo) {
-      this.lemonclient$removeIgnore();
-      SaveConfig.init();
-      this.lemonclient$discordRPC.Discord_Shutdown();
-      this.lemonclient$discordRPC.Discord_ClearPresence();
+      this.lemonclient$shutdownClient();
    }
 
    @Inject(method = "shutdown", at = @At("HEAD"))
    public void shutdown(CallbackInfo callbackInfo) {
+      this.lemonclient$shutdownClient();
+   }
+
+   @Unique
+   private boolean lemonclient$isInitialized() {
+      return LemonClient.INSTANCE != null && LemonClient.INSTANCE.cFontRenderer != null;
+   }
+
+   @Unique
+   private void lemonclient$shutdownClient() {
+      if (!this.lemonclient$isInitialized()) {
+         return;
+      }
+
       this.lemonclient$removeIgnore();
       SaveConfig.init();
       this.lemonclient$discordRPC.Discord_Shutdown();
@@ -222,6 +228,9 @@ public class MixinMinecraft {
    @Unique
    public void lemonclient$removeIgnore() {
       AntiSpam antiSpam = ModuleManager.getModule(AntiSpam.class);
+      if (antiSpam == null || antiSpam.ignoredList == null) {
+         return;
+      }
 
       for (String name : antiSpam.ignoredList) {
          SocialManager.delIgnore(name);

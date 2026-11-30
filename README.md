@@ -12,9 +12,9 @@
 
 # Modules
 
-571 modules, grouped by category:
+608 modules, grouped by category:
 
-## Combat (97)
+## Combat (103)
 
 - 32kTotem
 - AimAssist
@@ -28,6 +28,7 @@
 - AntiKnockback
 - AntiLevitation
 - AntiRegear
+- AntiTrap
 - ArmorRegear
 - arrow-dodge
 - attribute-swap
@@ -50,6 +51,7 @@
 - AutoCrystal
 - AutoDisconnect
 - AutoDrop
+- AutoFeetPlace
 - AutoHoleMine
 - AutoLog
 - AutoMend
@@ -95,6 +97,7 @@
 - KillAura
 - LoggedOutSpot
 - MiddleClickPearl
+- PacketExp
 - Quiver
 - Reach
 - RotationLock
@@ -103,6 +106,8 @@
 - self-trap
 - self-web
 - SelfBlock
+- SelfTrap
+- SelfWeb
 - SmoothAim
 - Surround
 - Swing
@@ -112,6 +117,7 @@
 - TridentTweaks
 - Trigger
 - TriggerBot
+- WebTrap
 - Yaw
 
 ## Dev (18)
@@ -135,7 +141,7 @@
 - SelfBed
 - SwordSwitch
 
-## Exploits (65)
+## Exploits (69)
 
 - 6bDupe
 - ambience
@@ -162,6 +168,7 @@
 - enderman-look
 - EntityRide
 - excavator
+- FakePearl
 - FastBreak
 - flamethrower
 - Fucker
@@ -188,6 +195,7 @@
 - PacketMine
 - PacketUtils
 - PathFinder
+- PearlSpoof
 - PingSpoof
 - Portal
 - RoofInteract
@@ -195,22 +203,27 @@
 - SpeedMine
 - stash-finder
 - StashFinder
+- Stresser
 - StrongholdFinder
 - TeleportFinder
 - TimeStamp
 - Toxic
+- TPCoordLog
 - TpsSync
 - TreasureMapCoords
 - vein-miner
 
-## GUI (11)
+## GUI (14)
 
+- Appearance
 - Background
 - click_gui
 - ClickGUI
 - Colors
 - Config
 - CustomFont
+- Desktop
+- Fonts
 - HudEditor
 - MainMenu
 - PortalGui
@@ -238,7 +251,7 @@
 - Watermark
 - Welcomer
 
-## Misc (166)
+## Misc (180)
 
 - air-place
 - AirPlace
@@ -258,6 +271,7 @@
 - AntiSpam
 - AntiTrapka
 - AntiVanish
+- ArmorWarner
 - ArrayList
 - Auto Duper
 - Auto Highway
@@ -311,6 +325,7 @@
 - ClientFont
 - ClientSideTime
 - ColorSigns
+- Coords
 - CopsAndCrims
 - Copy IP
 - DeathCoords
@@ -329,13 +344,18 @@
 - ExtraTab
 - ExtraTooltips
 - fake-player
+- FakePlayer
 - FancyChat
 - fast-use
+- FastExp
 - FastPlace
 - FastUse
 - FastWorldLoad
+- FlagDetect
 - ForcePlace
 - Gamemode
+- GhastFarmer
+- GhastNotify
 - ghost-hand
 - GhostHand
 - GreenText
@@ -351,7 +371,9 @@
 - IRC
 - ItemSaver
 - KeepSprint
+- KeyPearl
 - KillEffect
+- KillEffects
 - LagDetector
 - LagReducer
 - Language
@@ -381,12 +403,15 @@
 - packet-canceller
 - packet-logger
 - PacketLogger
+- PearlNotify
 - Peek
+- PopNotify
 - portals
 - potion-saver
 - Predict
 - PvPInfo
 - Regen
+- Replenish
 - RichPresence
 - rotation
 - RusherCrypt
@@ -403,15 +428,18 @@
 - swarm
 - Timer
 - Timestamps
+- ToolTips
 - Translate
 - Tunneler
+- UnfocusedCPU
 - XCarry
 
-## Movement (82)
+## Movement (84)
 
 - air-jump
 - anti-void
 - AntiAFK
+- AntiGlide
 - AntiLevitate
 - AntiVoid
 - auto-jump
@@ -440,6 +468,7 @@
 - fast-climb
 - FastFall
 - FastSwim
+- FastWeb
 - Flight
 - Fly
 - Freecam
@@ -505,7 +534,7 @@
 - NoteSpam
 - test Module
 
-## Render (104)
+## Render (112)
 
 - ActiveSpawners
 - Animations
@@ -530,6 +559,7 @@
 - BreakESP
 - BreakHighlight
 - BreakIndicators
+- BreakingESP
 - BurrowESP
 - camera-tweaks
 - CameraClip
@@ -550,14 +580,17 @@
 - F3Spoofer
 - FakeHack
 - FogColor
+- FovMod
 - free-look
 - FreeLook
 - FullBright
 - hand-view
+- Highlight
 - Hitmarkers
 - hole-esp
 - HoleESP
 - HurtCam
+- InventoryPreview
 - item-highlight
 - item-physics
 - ItemPhysics
@@ -566,6 +599,7 @@
 - LogoutSpots
 - LowShield
 - marker
+- Model
 - Nametags
 - NewChunks
 - no-render
@@ -574,6 +608,7 @@
 - NoEntityHit
 - NoEntityTrace
 - NoFallingBlocks
+- NoLag
 - NoRender
 - NoRotate
 - NoWeather
@@ -585,6 +620,7 @@
 - RotateFixer
 - SeeBarriers
 - Seeker
+- Shader
 - Shaders
 - ShulkerESP
 - ShulkerViewer
@@ -594,6 +630,7 @@
 - SourceRemover
 - storage-esp
 - SwingSpeed
+- TileESP
 - time-changer
 - Tracers
 - trail
