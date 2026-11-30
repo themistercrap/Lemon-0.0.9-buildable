@@ -12,11 +12,12 @@
 
 # Modules
 
-478 modules, grouped by category:
+571 modules, grouped by category:
 
-## Combat (87)
+## Combat (97)
 
 - 32kTotem
+- AimAssist
 - Anchor
 - anchor-aura
 - anti-anchor
@@ -24,6 +25,7 @@
 - anti-bed
 - AntiAim
 - AntiCity
+- AntiKnockback
 - AntiLevitation
 - AntiRegear
 - ArmorRegear
@@ -74,18 +76,25 @@
 - BurrowBypass
 - CevBlocker
 - CevBreaker
+- CombatInfo
 - CrawlTrap
 - Criticals
 - crystal-aura
+- CrystalAura
 - CrystalHit
+- FastBowRelease
 - FeetTrap
+- HitBox
 - hitboxes
 - HitboxIgnore
 - hole-filler
 - HoleFill
 - Ignite
 - kill-aura
+- kill_aura
 - KillAura
+- LoggedOutSpot
+- MiddleClickPearl
 - Quiver
 - Reach
 - RotationLock
@@ -99,6 +108,7 @@
 - Swing
 - TickShift
 - Trap
+- TridentAimBot
 - TridentTweaks
 - Trigger
 - TriggerBot
@@ -125,11 +135,13 @@
 - SelfBed
 - SwordSwitch
 
-## Exploits (44)
+## Exploits (65)
 
 - 6bDupe
 - ambience
 - AntiChunkBan
+- AntiGhostBlocks
+- AntiWeather
 - auto-breed
 - auto-brewer
 - auto-mount
@@ -137,6 +149,9 @@
 - auto-shearer
 - auto-sign
 - auto-smelter
+- AutoFarm
+- BedGodMode
+- BlockSpoof
 - BowExploit
 - build-height
 - ClickTP
@@ -145,24 +160,34 @@
 - Crasher
 - echest-farmer
 - enderman-look
+- EntityRide
 - excavator
 - FastBreak
 - flamethrower
 - Fucker
 - highway-builder
+- InfiniteChatLength
 - infinity-miner
 - InventorySync
+- KeyRepeat
+- LagBack
 - liquid-filler
 - LiquidInteract
 - MioClip
 - MountFinder
 - no-ghost-blocks
+- NoBreakDelay
 - NoDesync
+- NoPush
+- NoServerRotation
+- NoTurn
 - NoWeb
+- OffHandCrash
 - Orebfuscator
 - packet-mine
 - PacketMine
 - PacketUtils
+- PathFinder
 - PingSpoof
 - Portal
 - RoofInteract
@@ -170,11 +195,18 @@
 - SpeedMine
 - stash-finder
 - StashFinder
+- StrongholdFinder
+- TeleportFinder
+- TimeStamp
+- Toxic
+- TpsSync
+- TreasureMapCoords
 - vein-miner
 
-## GUI (10)
+## GUI (11)
 
 - Background
+- click_gui
 - ClickGUI
 - Colors
 - Config
@@ -206,7 +238,7 @@
 - Watermark
 - Welcomer
 
-## Misc (141)
+## Misc (166)
 
 - air-place
 - AirPlace
@@ -215,14 +247,18 @@
 - anti-hunger
 - anti-packet-kick
 - AntiBookBan
+- AntiBot
 - AntiBots
 - AntiContainer
 - AntiHunger
 - AntiLag
+- AntiLagMachine
 - AntiPacket
 - AntiQuit
 - AntiSpam
+- AntiTrapka
 - AntiVanish
+- ArrayList
 - Auto Duper
 - Auto Highway
 - auto-clicker
@@ -235,9 +271,11 @@
 - auto-respawn
 - auto-tool
 - AutoAccept
+- AutoAuth
 - AutoEat
 - AutoEXP
 - AutoFish
+- AutoGApple
 - AutoGear
 - AutoHole
 - AutoMine
@@ -247,6 +285,7 @@
 - AutoReply
 - AutoRespawn
 - AutoShear
+- AutoSign
 - AutoSorter
 - AutoSoup
 - AutoSpawner
@@ -263,16 +302,23 @@
 - break-delay
 - ChatAppend
 - ChatColors
+- ChatFeatures
+- ChatFilter
 - ChatModifier
 - chest-swap
 - ChestAura
 - ChestStealer
+- ClientFont
 - ClientSideTime
 - ColorSigns
 - CopsAndCrims
 - Copy IP
+- DeathCoords
 - discord-presence
 - DiscordRPC
+- ElytraReplace
+- EnchantEffect
+- EnderManLook
 - Environment
 - exp-thrower
 - ExtraChat
@@ -287,6 +333,7 @@
 - fast-use
 - FastPlace
 - FastUse
+- FastWorldLoad
 - ForcePlace
 - Gamemode
 - ghost-hand
@@ -301,6 +348,9 @@
 - InvCleaner
 - inventory-tweaks
 - InventoryCleaner
+- IRC
+- ItemSaver
+- KeepSprint
 - KillEffect
 - LagDetector
 - LagReducer
@@ -313,6 +363,7 @@
 - middle-click-extra
 - MiddleClick
 - MobOwner
+- ModuleSoundAlert
 - MultiTask
 - name-protect
 - NameProtect
@@ -320,6 +371,8 @@
 - no-mining-trace
 - no-rotate
 - no-status-effects
+- NoDamageTeam
+- NoInteract
 - NoKick
 - NoMineAnimation
 - NoteBot
@@ -338,23 +391,28 @@
 - rotation
 - RusherCrypt
 - Scaffold
+- Scoreboard
 - Search
 - server-spoof
+- SkinBlonker
 - sound-blocker
 - spam
 - Spammer
 - speed-mine
+- StreamerMode
 - swarm
 - Timer
 - Timestamps
 - Translate
+- Tunneler
 - XCarry
 
-## Movement (67)
+## Movement (82)
 
 - air-jump
 - anti-void
 - AntiAFK
+- AntiLevitate
 - AntiVoid
 - auto-jump
 - auto-walk
@@ -362,12 +420,17 @@
 - AutoWalk
 - Blink
 - BoatFly
+- BoatPhase
+- CameraNoClip
 - ChorusControl
 - click-tp
 - ClickPearl
+- ClickTeleport
+- Clip
 - elytra-boost
 - elytra-fly
 - ElytraFly
+- ElytraPlus
 - ElytraSwap
 - ElytraTweaks
 - entity-control
@@ -378,6 +441,7 @@
 - FastFall
 - FastSwim
 - Flight
+- Fly
 - Freecam
 - gui-move
 - high-jump
@@ -385,6 +449,7 @@
 - HoleSnap
 - IceSpeed
 - InventoryMove
+- InventoryWalk
 - Jesus
 - LevitationControl
 - LiquidSpeed
@@ -392,13 +457,17 @@
 - LongJump
 - no-fall
 - no-slow
+- NoClip
 - NoFall
 - NoForceRotate
 - NoGlitchBlocks
 - NoJumpDelay
 - NoSlow
+- NoSlowDown
+- OldPositionTeleport
 - PacketFly
 - Parkour
+- ParkourHelper
 - Pearl
 - Phase
 - PhaseWalk
@@ -417,7 +486,10 @@
 - StrafeBypass
 - TargetStrafe
 - trident-boost
+- TridentBoost
 - Velocity
+- WallClimb
+- WaterLeave
 - WaterSpeed
 
 ## qwq (10)
@@ -433,17 +505,23 @@
 - NoteSpam
 - test Module
 
-## Render (83)
+## Render (104)
 
 - ActiveSpawners
+- Animations
 - AntiFog
+- BarriersVision
 - better-tab
 - better-tooltips
+- BetterHotbar
+- BetterSelection
 - block-esp
 - block-selection
+- BlockESP
 - BlockHighlight
 - BlockOutline
 - BlockTweaks
+- BloodParticles
 - blur
 - Borders
 - boss-stack
@@ -451,20 +529,27 @@
 - break-indicators
 - BreakESP
 - BreakHighlight
+- BreakIndicators
 - BurrowESP
 - camera-tweaks
+- CameraClip
 - Cape
 - Capes
 - Chams
+- ChatMention
 - ChorusViewer
 - city-esp
 - ClientTime
 - ColorModifier
 - Crosshair
 - CrystalChams
+- DamageParticles
 - Entities
 - entity-owner
 - ESP
+- F3Spoofer
+- FakeHack
+- FogColor
 - free-look
 - FreeLook
 - FullBright
@@ -472,16 +557,22 @@
 - Hitmarkers
 - hole-esp
 - HoleESP
+- HurtCam
 - item-highlight
 - item-physics
+- ItemPhysics
 - light-overlay
 - logout-spots
 - LogoutSpots
+- LowShield
 - marker
 - Nametags
 - NewChunks
 - no-render
 - NoBob
+- NoCaveCulling
+- NoEntityHit
+- NoEntityTrace
 - NoFallingBlocks
 - NoRender
 - NoRotate
@@ -492,6 +583,7 @@
 - RangeCircle
 - RenderTweaks
 - RotateFixer
+- SeeBarriers
 - Seeker
 - Shaders
 - ShulkerESP
@@ -517,4 +609,5 @@
 - Waypoints
 - weather-changer
 - Xray
+- XrayBypass
 - Zoom
