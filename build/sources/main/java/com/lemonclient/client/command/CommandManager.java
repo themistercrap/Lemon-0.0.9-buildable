@@ -20,6 +20,7 @@ import com.lemonclient.client.command.commands.ModulesCommand;
 import com.lemonclient.client.command.commands.MsgsCommand;
 import com.lemonclient.client.command.commands.OpenFolderCommand;
 import com.lemonclient.client.command.commands.PrefixCommand;
+import com.lemonclient.client.command.commands.RandarCommand;
 import com.lemonclient.client.command.commands.RefreshGUICommand;
 import com.lemonclient.client.command.commands.SaveConfigCommand;
 import com.lemonclient.client.command.commands.SetCommand;
@@ -51,6 +52,7 @@ public class CommandManager {
       addCommand(new MsgsCommand());
       addCommand(new OpenFolderCommand());
       addCommand(new PrefixCommand());
+      addCommand(new RandarCommand());
       addCommand(new RefreshGUICommand());
       addCommand(new SaveConfigCommand());
       addCommand(new SetCommand());
