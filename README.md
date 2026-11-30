@@ -1,4 +1,4 @@
-# lemon 0.0.9 buildable
+# lemon 0.0.9 | 1.12.2 Hacked Utility
 - about : This source code is for anyone who wants to install Lemon 0.0.9.
 - Code: well i've made it clean! just use the github workflow and you get lemon release 0.0.9 !
 - well, still wanna make this private?
